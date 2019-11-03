@@ -10,7 +10,7 @@ When taking on a story, follow the process of creating a branch extending from "
 * hotfix/BUG_NAME or
 * hotfix/ISSUE_NUMBER
 
-**Get more recent changes from master: **
+**Get more recent changes from master:**
 ***
 * git pull from master 
 
