@@ -12,8 +12,8 @@ When taking on a story, follow the process of creating a branch extending from "
 
 **Get more recent changes from master:**
 ***
-* git pull from master 
+1.  git pull from master 
 
 **Create new branch from most updated master branch:**
 ***
-* git checkout -b BRANCH_NAME
+2.  git checkout -b BRANCH_NAME
