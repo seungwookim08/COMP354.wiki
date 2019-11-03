@@ -1,1 +1,1 @@
-Welcome to the COMP354 wiki!
+Welcome to the COMP354 frontend wiki!
