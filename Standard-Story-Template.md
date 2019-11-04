@@ -8,6 +8,8 @@ Description of the story
 **Task List for Story Completion** (Back-End)
 - [ ] Code
 - [ ] Write Test Cases
+- [ ] Screenshots for UI that you coded
+- [ ] Any specific diagrams needed to represent your coded (if necessary)
 - [ ] Unit Testing
 - [ ] Manual Testing
 
