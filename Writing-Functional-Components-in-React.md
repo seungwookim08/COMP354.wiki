@@ -57,7 +57,7 @@ So for example like before, to use the useState hook to use React's "state", you
 ```
 import React, {useState} from 'react';
 
-const Welcome1 = () => {
+const Welcome = () => {
     //put your hooks here
     const [name,setName] = useState("Patrick");
     const [school, setSchool] = useState("Concordia");
