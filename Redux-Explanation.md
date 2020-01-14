@@ -82,12 +82,6 @@ This component uses the cart and user state information. Let's focus on the user
 
 This is because this is what we have defined in our user reducer.
 
-# Using information from state
-to do this we need a few things:
-1.import {connect} from 'react-redux';
-2.write the mapStateToProps function
-3.use connect to connect mapStateToProps and the Component itself
-4.destructure the field we want to use in the state as a prop
 
 
 
